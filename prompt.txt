@@ -1,0 +1,1 @@
+In the Tool Manager window, please change the title from "Tool Manager" to "Ivan's Tool Library".
